@@ -1,4 +1,5 @@
-epositorio de Práctica de PHP y JavaScript
+Repositorio de Práctica de PHP y JavaScript
+
 Este repositorio contiene el código de una práctica que demuestra la creación de un sistema básico para gestionar datos de participantes de capacitaciones. La práctica incluye un frontend simple en HTML y PHP para mostrar los datos, JavaScript para manejar las acciones del usuario y un backend en PHP para actualizar la base de datos.
 
 El proyecto es una excelente demostración de las tecnologías y conceptos que se han visto. Sin embargo, hay áreas importantes de mejora, especialmente en la seguridad y la estructura del código.
